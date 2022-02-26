@@ -26,5 +26,4 @@ D.3) Work Intsance 3: immediately folllowing D.2 do a removal of a entry followe
 
 
 D.4) Work Instance 4: immediately following D.3 do a find using input that should retrieve at least one entry. Now do a find using input that should retrieve no entries.
-Place screenshots of each find here
 <img width="304" alt="Screen Shot 2022-02-25 at 11 20 38 PM" src="https://user-images.githubusercontent.com/57647370/155834735-467917f5-5002-44aa-80ea-b2cabf271091.png">
