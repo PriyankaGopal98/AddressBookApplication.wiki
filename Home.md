@@ -22,5 +22,6 @@ D.3) Work Intsance 3: <img width="310" alt="Screen Shot 2022-02-25 at 11 20 30 P
 
 
 D.4) Work Instance 4:<img width="304" alt="Screen Shot 2022-02-25 at 11 20 38 PM" src="https://user-images.githubusercontent.com/57647370/155834735-467917f5-5002-44aa-80ea-b2cabf271091.png">
-E.
-<img width="1416" alt="Screen Shot 2022-02-25 at 11 45 26 PM" src="https://user-images.githubusercontent.com/57647370/155834965-2742e998-eaaa-4b9f-b76e-26dd3c9486bb.png">
+
+
+E.<img width="1416" alt="Screen Shot 2022-02-25 at 11 45 26 PM" src="https://user-images.githubusercontent.com/57647370/155834965-2742e998-eaaa-4b9f-b76e-26dd3c9486bb.png">
