@@ -7,7 +7,10 @@ A.2)List of Classes: The data structure for the address book is an ArrayList.
 Section B:JavaDoc URL
 file:///Users/priyankagopal/%20IdeaProjects/CS401-03/AddressBookApplication/index.html
 
-Section C
+Section C:
+
+
+
 Section D: Working Screenshots: screenshots showing your Java Application working (capture screen dumps into a word document) for the following cases:
 D.1) Work Instance 1: Read in entries from data file followed by listing. The data file must contain a minimum of 5 addresses. Show output screenshot and also show corresponding contents of data file
 <img width="622" alt="Screen Shot 2022-02-25 at 11 19 39 PM" src="https://user-images.githubusercontent.com/57647370/155834582-e5d60671-eb19-4baa-80a7-422d1d20b73c.png">
